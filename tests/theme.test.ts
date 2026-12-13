@@ -19,7 +19,7 @@ describe("lightsOffVariant", () => {
 
 describe("card backs", () => {
   it("assigns a fixed illustration to each seat", () => {
-    expect(CARD_BACKS.map((src) => src.match(/back-([a-z]+)-m\.png$/)?.[1])).toEqual([
+    expect(CARD_BACKS.map((src) => src.match(/back-([a-z]+)-m2\.png$/)?.[1])).toEqual([
       "caveira",
       "cat",
       "borboleta",

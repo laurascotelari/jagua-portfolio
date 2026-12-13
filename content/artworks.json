@@ -1,5 +1,21 @@
 [
   {
+    "file": "desen_cabelereiro_800px.png",
+    "title": {
+      "pt": "A Poda",
+      "en": "Hairdresser"
+    },
+    "description": {
+      "pt": "Essa obra surgiu de um pensamento que tive um tempinho atrás e desde então ele vive voltando à minha cabeça. Lembro de ter escrito 'viver é podar os ramos' no canto de um desenho, meio sem motivo, mas quanto mais eu pensava nessa frase, mais sentido ela parecia fazer. Quando paro pra pensar que cada momento se ramifica em infinitas possibilidades e escolher uma coisa é não escolher todas as outras, fica difícil não imaginar os inúmeros raminhos que são descartados a todo instante e os caminhos que se iniciaram e não deram em lugar nenhum. É um pouco doloroso pensar assim. Não consigo evitar o pequeno luto que sinto por todas as versões de mim mesma que morrem toda vez que eu tomo uma decisão, mas é preciso tomar decisões, é preciso podar os ramos. Pensando nisso tudo, quis fazer um quadro que representasse não só o ramo principal, que cresce reto e para cima, mas também todos os pequenos ramos que foram podados no passado, porque, de certa forma, todas essas versões rejeitadas ainda caminham comigo.",
+      "en": "This piece came from a thought I had a while back that has kept coming back to me ever since. I remember writing 'to live is to prune the branches' in the corner of a drawing, almost for no reason, but the more I thought about that sentence, the more sense it seemed to make. When I stop to think that every moment branches into infinite possibilities, and that choosing one thing means not choosing all the others, it's hard not to picture the countless little twigs discarded at every instant and the paths that started and led nowhere. It's a little painful to think this way. I can't avoid the small grief I feel for every version of myself that dies each time I make a decision, but decisions have to be made; the branches have to be pruned. With all of that in mind, I wanted to make a picture that would represent not only the main branch, growing straight and upward, but also all the small branches pruned in the past, because in a way all those rejected versions still walk with me."
+    },
+    "meaning": {
+      "pt": "As cartas dizem: vai doer, mas você precisa podar os ramos.",
+      "en": "The cards say: it will hurt, but you need to prune the branches."
+    },
+    "isCard": true
+  },
+  {
     "file": "desenho_abstract_800px.png",
     "title": {
       "pt": "Vultos 1",
@@ -13,6 +29,18 @@
     "meaning": {
       "pt": "O dia de hoje está cercado de incertezas e traços mal definidos. Fique atento: ao olhar pela janela, é possível que a paisagem esboce o vulto do passado e traga sentimentos mal resolvidos.",
       "en": "Today is surrounded by uncertainty and ill-defined lines. Stay alert: when you look out the window, the landscape may sketch a silhouette of the past and bring unresolved feelings with it."
+    },
+    "isCard": true
+  },
+  {
+    "file": "desenho_artemis_800px.png",
+    "title": {
+      "pt": "Ártemis",
+      "en": "Artemis"
+    },
+    "meaning": {
+      "pt": "As cartas dizem que você tem carregado uma inquietação muito forte dentro de si. Elas sugerem que você vá até a floresta mais próxima, na calada da noite, e grite até a sua voz acabar. Pense nisso.",
+      "en": "The cards say you have been carrying a very strong restlessness inside you. They suggest you go to the nearest forest, in the dead of night, and scream until your voice gives out. Think about it."
     },
     "isCard": true
   },
@@ -47,6 +75,22 @@
     "meaning": {
       "pt": "Certos problemas só podem ser resolvidos com uma noite de insônia. Se você estiver se sentindo perdido, as cartas sugerem uma madrugada de olhos abertos para retraçar a rota.",
       "en": "Some problems can only be solved with a sleepless night. If you're feeling lost, the cards suggest you spend the small hours with your eyes open, retracing your route."
+    },
+    "isCard": true
+  },
+  {
+    "file": "desenho_bruxa_800px.png",
+    "title": {
+      "pt": "Bruxa",
+      "en": "Witch"
+    },
+    "description": {
+      "pt": "Gostaria de dizer que esse desenho tem um significado profundo e elaborado, mas existem momentos em que eu só desenho por diversão e vou pintando o que me vem à mente sem muito questionar. Esse desenho surgiu justamente em um desses momentos descontraídos. Um artista que eu admiro muito me convidou para fazer uma arte colaborativa: ele iria esculpir um diorama de uma construção meio abandonada e eu pintaria a parede lateral como se fosse um grafite. Eu me diverti muito com a proposta, meu sonho sempre foi pintar empenas em grandes prédios de São Paulo ou outra grande cidade por aí, mas enquanto tomo coragem para superar o medo de altura, pude imaginar um pouco como os meus desenhos ficariam em uma parede abandonada.",
+      "en": "I wish I could say this drawing has a deep, elaborate meaning, but there are moments when I just draw for fun and paint whatever comes to mind without questioning it much. This drawing came about in exactly one of those easygoing moments. An artist I admire a lot invited me to make a collaborative piece: he would sculpt a diorama of a somewhat abandoned building, and I would paint the side wall as if it were graffiti. I had a lot of fun with the idea. My dream has always been to paint the blank side walls of tall buildings in São Paulo or some other big city, but while I work up the courage to get over my fear of heights, I got to imagine a little of how my drawings would look on an abandoned wall."
+    },
+    "meaning": {
+      "pt": "Uma cena conhecida pode te causar uma impressão estranha hoje. Volte a ela com a curiosidade de quem ganhou um olho a mais. Talvez você perceba o detalhe que vinha tentando chamar sua atenção.",
+      "en": "A familiar scene may strike you as strange today. Go back to it with the curiosity of someone who has gained an extra eye. You might notice the detail that had been trying to catch your attention."
     },
     "isCard": true
   },
@@ -159,6 +203,13 @@
     },
     "year": 2022,
     "isCard": true
+  },
+  {
+    "file": "desenho_dulce_800px.png",
+    "title": {
+      "pt": "Onde andará Dulce Veiga?",
+      "en": "Where could Dulce Veiga be?"
+    }
   },
   {
     "file": "desenho_fuinha_robo_800px.png",
@@ -306,6 +357,22 @@
     "isCard": true
   },
   {
+    "file": "desenho_portal_art_800px.png",
+    "title": {
+      "pt": "Portal",
+      "en": "Portal"
+    },
+    "description": {
+      "pt": "A criação artística é, para mim, uma forma de reviver momentos passados e ensaiar estados futuros. Quando eu me sento para desenhar e o lápis passa a dançar sobre o papel, é como se um pequeno portal se abrisse e eu pudesse finalmente alcançar uma parte fugidia da minha consciência. Nem sempre gosto do que vejo nesse portal. Às vezes me pego recriando o passado como algo mais bonito do que realmente foi, triste por estar vivendo uma versão decadente de mim mesma. Porém, quando olho para a arte finalizada sobre o papel e ela me encara de volta, consigo enxergar as coisas com mais clareza.",
+      "en": "For me, making art is a way of reliving past moments and rehearsing future states. When I sit down to draw and the pencil starts to dance across the paper, it's as if a small portal opens and I can finally reach an elusive part of my consciousness. I don't always like what I see through that portal. Sometimes I catch myself recreating the past as something more beautiful than it really was, sad to be living a diminished version of myself. But when I look at the finished art on the paper and it stares back at me, I can see things more clearly."
+    },
+    "meaning": {
+      "pt": "Pegue um lápis ou uma caneta e faça um desenho. Pode ser só um rabisco no canto da agenda. Às vezes é por uma abertura pequena como essa que uma ideia fugidia encontra passagem.",
+      "en": "Pick up a pencil or a pen and make a drawing. It can be just a scribble in the corner of a planner. Sometimes it is through an opening that small that an elusive idea finds its way through."
+    },
+    "isCard": true
+  },
+  {
     "file": "desenho_pote_800px.png",
     "title": {
       "pt": "O Pote",
@@ -423,6 +490,38 @@
     "isCard": true
   },
   {
+    "file": "desenho_tv_800px.png",
+    "title": {
+      "pt": "TV",
+      "en": "TV"
+    },
+    "description": {
+      "pt": "A vontade de criar essa arte surgiu de uma percepção incômoda sobre a forma como eu estava levando os meus dias: eu sentia que estava experienciando o mundo de forma limitada, filtrada e com muitos intermediários. As experiências chegavam a mim com pedaços faltantes, as cores desbotadas e sem as texturas e asperezas que uma vida verdadeiramente vivida geralmente traz. Eu enxergava o mundo através de telas ou janelas, sem coragem de sair do meu quarto, talvez uma herança dos anos de quarentena. Não sei exatamente em que momento, mas as paredes começaram a parecer apertadas demais e o mundo exterior, atraente demais. Nesse momento, eu senti que estava pronta para botar o pé para fora e passar a experimentar a realidade sob a minha própria ótica.",
+      "en": "The urge to make this piece came from an uncomfortable realization about the way I was spending my days: I felt I was experiencing the world in a limited, filtered way, through too many intermediaries. Experiences reached me with pieces missing, the colors faded, and without the textures and roughness that a truly lived life usually brings. I saw the world through screens or windows, without the courage to leave my room, perhaps a leftover from the quarantine years. I don't know exactly when, but the walls started to feel too tight and the outside world too appealing. In that moment, I felt ready to step outside and start experiencing reality through my own lens."
+    },
+    "meaning": {
+      "pt": "Olhe ao seu redor. Se as paredes estiverem ficando apertadas demais, está na hora de buscar novos espaços.",
+      "en": "Look around you. If the walls are getting too tight, it's time to look for new spaces."
+    },
+    "isCard": true
+  },
+  {
+    "file": "desenho_vila_800px.png",
+    "title": {
+      "pt": "Vila",
+      "en": "Village"
+    },
+    "description": {
+      "pt": "Fiz essa arte em um período em que andava com muita saudade da minha família e da minha casa em Rio Preto. Desde o momento em que me mudei para estudar fora, passei a sentir que a definição de 'minha casa' mudou bastante: é uma sensação agridoce, ao mesmo tempo que fico feliz ao pensar que pertenço a dois lugares diferentes, sinto também que a saudade é algo que jamais vai me abandonar por completo, e eu não tenho escolha senão achar um jeito de lidar com ela. Se estou aqui, sinto falta de lá, e se estou lá, sinto falta daqui. É como se eu tivesse uma vontade constante de voltar pra casa, não importa onde estou. Entretanto, percebi que essa inquietação se aquietava um pouco quando eu passava a me enxergar como minha própria casa. Apesar de clichê, me deixou feliz pensar que esse poderia ser um lugar do qual eu não precisaria sentir saudade, porque carregaria comigo por onde quer que eu fosse.",
+      "en": "I made this piece during a time when I really missed my family and my home in Rio Preto. From the moment I moved away to study, I started to feel that the definition of 'my home' had changed a lot. It's a bittersweet feeling: I'm glad to think I belong to two different places, and I also feel that this longing is something that will never leave me completely, so I have no choice but to find a way to live with it. If I'm here, I miss there, and if I'm there, I miss here. It's as if I have a constant wish to go back home, no matter where I am. Still, I realized this restlessness eased a little when I began to see myself as my own home. Cliché as it is, it made me happy to think this could be a place I wouldn't have to miss, because I would carry it with me wherever I went."
+    },
+    "meaning": {
+      "pt": "Talvez a saudade esteja apertando, mas não se sinta culpado por querer construir seu próprio lar.",
+      "en": "Maybe the longing is pressing in, but don't feel guilty for wanting to build a home of your own."
+    },
+    "isCard": true
+  },
+  {
     "file": "quadro_asa_inseto.png",
     "title": {
       "pt": "Guardiã",
@@ -430,4 +529,5 @@
     },
     "year": 2023
   }
+
 ]
