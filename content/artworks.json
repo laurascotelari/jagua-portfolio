@@ -1,6 +1,6 @@
 [
   {
-    "file": "desen_cabelereiro_800px.png",
+    "file": "desenho_cabelereiro_800px.png",
     "title": {
       "pt": "A Poda",
       "en": "Hairdresser"
@@ -154,6 +154,14 @@
     "isCard": true
   },
   {
+    "file": "desenho_olhar_inquieto_800px.png",
+    "title": {
+      "pt": "Olhar Inquieto",
+      "en": "Restless Gaze"
+    },
+    "isCard": false
+  },
+  {
     "file": "desenho_concha_800px.png",
     "title": {
       "pt": "Maresia",
@@ -272,6 +280,22 @@
     "isCard": true
   },
   {
+    "file": "desenho_carangueijo_800px.png",
+    "title": {
+      "pt": "Caranguejo",
+      "en": "Crab"
+    },
+    "isCard": false
+  },
+  {
+    "file": "desenho_estatua_800px.png",
+    "title": {
+      "pt": "Troca de Olhares",
+      "en": "Eye Exchange"
+    },
+    "isCard": false
+  },
+  {
     "file": "desenho_onda_800px.png",
     "title": {
       "pt": "Mãe-mar",
@@ -287,6 +311,22 @@
     },
     "year": 2021,
     "isCard": true
+  },
+  {
+    "file": "desenho_planta_carnivora_800px.png",
+    "title": {
+      "pt": "Planta Carnívora",
+      "en": "Carnivorous Plant"
+    },
+    "isCard": false
+  },
+  {
+    "file": "desenho_guerreira_800px.png",
+    "title": {
+      "pt": "O Reencontro",
+      "en": "The Reunion"
+    },
+    "isCard": false
   },
   {
     "file": "desenho_organizer_800px.png",
@@ -323,6 +363,14 @@
     "isCard": true
   },
   {
+    "file": "desenho_casas_800px.png",
+    "title": {
+      "pt": "Identidade",
+      "en": "Identity"
+    },
+    "isCard": false
+  },
+  {
     "file": "desenho_ovelha_negra_800px.png",
     "title": {
       "pt": "Ovelha Negra",
@@ -355,6 +403,14 @@
     },
     "year": 2018,
     "isCard": true
+  },
+  {
+    "file": "desenho_ambar_800px.png",
+    "title": {
+      "pt": "Memórias Conservadas em Âmbar",
+      "en": "Preserved Memories in Amber"
+    },
+    "isCard": false
   },
   {
     "file": "desenho_portal_art_800px.png",
@@ -457,6 +513,14 @@
     "year": 2024
   },
   {
+    "file": "desenho_tamandua_800px.png",
+    "title": {
+      "pt": "Tamanduá",
+      "en": "Anteater"
+    },
+    "isCard": false
+  },
+  {
     "file": "desenho_senhor_dos_aneis_800px.png",
     "title": {
       "pt": "Condado",
@@ -506,6 +570,14 @@
     "isCard": true
   },
   {
+    "file": "desenho_rosto_coracao_800px.png",
+    "title": {
+      "pt": "O Palhaço",
+      "en": "The Clown"
+    },
+    "isCard": false
+  },
+  {
     "file": "desenho_vila_800px.png",
     "title": {
       "pt": "Vila",
@@ -522,12 +594,11 @@
     "isCard": true
   },
   {
-    "file": "quadro_asa_inseto.png",
+    "file": "desenho_guardia_800px.png",
     "title": {
       "pt": "Guardiã",
       "en": "Guardian"
     },
     "year": 2023
   }
-
 ]
